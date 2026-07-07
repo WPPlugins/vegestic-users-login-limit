@@ -1,0 +1,378 @@
+# Copyright (C) 2026 Vegestic Solutions
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Vegestic - Users Login Limit 2.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/vegestic-users-login-limit\n"
+"POT-Creation-Date: 2026-06-26 20:24+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-06-26 20:24+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: manual\n"
+"X-Domain: vegestic-users-login-limit\n"
+
+msgid "Account Info"
+msgstr ""
+
+msgid "Actions"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Active Login Sessions"
+msgstr ""
+
+msgid "Active Sessions"
+msgstr ""
+
+msgid "Add Protected User"
+msgstr ""
+
+msgid "Add User"
+msgstr ""
+
+msgid "Add users, set per-account login limits, and open a dedicated details page for each protected account."
+msgstr ""
+
+msgid "All currently active logins across protected users."
+msgstr ""
+
+msgid "All recorded login events"
+msgstr ""
+
+msgid "Allowed concurrent logins"
+msgstr ""
+
+msgid "Back to Protected Users"
+msgstr ""
+
+msgid "Block Users"
+msgstr ""
+
+msgid "Blocked"
+msgstr ""
+
+msgid "Blocked Attempts"
+msgstr ""
+
+msgid "Choose a user from the block list to view their details."
+msgstr ""
+
+msgid "Choose a user, set a session limit, and optionally disable it right away."
+msgstr ""
+
+msgid "Current session tokens from WordPress"
+msgstr ""
+
+msgid "Currently active sessions across managed accounts."
+msgstr ""
+
+msgid "Currently open devices"
+msgstr ""
+
+msgid "Custom Login Attempt Message"
+msgstr ""
+
+msgid "Dashboard"
+msgstr ""
+
+msgid "Details"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Do not apply limits to your own admin account — it may prevent you from logging in."
+msgstr ""
+
+msgid "Edit Login Message"
+msgstr ""
+
+msgid "Edit the message shown to users when their account reaches its session limit."
+msgstr ""
+
+msgid "Email"
+msgstr ""
+
+msgid "Enable limits"
+msgstr ""
+
+msgid "Enable session limiting globally"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Enjoying the Plugin?"
+msgstr ""
+
+msgid "Export CSV"
+msgstr ""
+
+msgid "Global Settings"
+msgstr ""
+
+msgid "Global session limiting toggle."
+msgstr ""
+
+msgid "IP"
+msgstr ""
+
+msgid "IP Tracking"
+msgstr ""
+
+msgid "If Vegestic - Users Login Limit helps protect your site, please take a moment to leave a review on WordPress.org. It helps others discover the plugin and keeps development going."
+msgstr ""
+
+msgid "Important:"
+msgstr ""
+
+msgid "Invalid user selected for CSV export."
+msgstr ""
+
+msgid "Invalid user selected."
+msgstr ""
+
+msgid "Last IP"
+msgstr ""
+
+msgid "Last Login"
+msgstr ""
+
+msgid "Last blocked attempt"
+msgstr ""
+
+msgid "Last login"
+msgstr ""
+
+msgid "Latest connection data"
+msgstr ""
+
+msgid "Limit"
+msgstr ""
+
+msgid "Limit %1$d reached with %2$d active session(s)."
+msgstr ""
+
+msgid "Local Network"
+msgstr ""
+
+msgid "Location"
+msgstr ""
+
+msgid "Login History"
+msgstr ""
+
+msgid "Login IP address and geolocation are recorded automatically."
+msgstr ""
+
+msgid "Login Message"
+msgstr ""
+
+msgid "Login Time"
+msgstr ""
+
+msgid "Login message updated successfully."
+msgstr ""
+
+msgid "Logins stopped by the limit"
+msgstr ""
+
+msgid "Logout All"
+msgstr ""
+
+msgid "Logout All Sessions"
+msgstr ""
+
+msgid "Manage Protected Users"
+msgstr ""
+
+msgid "Managed Users"
+msgstr ""
+
+msgid "Message Text"
+msgstr ""
+
+msgid "Next"
+msgstr ""
+
+msgid "No active sessions found for this user."
+msgstr ""
+
+msgid "No history entries yet."
+msgstr ""
+
+msgid "No login history recorded yet."
+msgstr ""
+
+msgid "No protected users found. Add a user on the Block Users page first."
+msgstr ""
+
+msgid "No users added yet. Add a user above to get started."
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
+msgid "Only %d session(s) are allowed for this account. Please log out from another device and try again."
+msgstr ""
+
+msgid "Open User Details"
+msgstr ""
+
+msgid "Page %1$s of %2$s"
+msgstr ""
+
+msgid "Paused"
+msgstr ""
+
+msgid "Please select a protected user to see full details."
+msgstr ""
+
+msgid "Plugin Status"
+msgstr ""
+
+msgid "Previous"
+msgstr ""
+
+msgid "Protected Accounts"
+msgstr ""
+
+msgid "Protected Users"
+msgstr ""
+
+msgid "Protected user"
+msgstr ""
+
+msgid "Quick Actions"
+msgstr ""
+
+msgid "Rate on WordPress.org"
+msgstr ""
+
+msgid "Recent login and blocked attempts"
+msgstr ""
+
+msgid "Registered"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Role"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Save Changes"
+msgstr ""
+
+msgid "Save Message"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
+
+msgid "Security Summary"
+msgstr ""
+
+msgid "Select"
+msgstr ""
+
+msgid "Select Protected User"
+msgstr ""
+
+msgid "Select User"
+msgstr ""
+
+msgid "Select a protected user to view login limits, active sessions, and login history."
+msgstr ""
+
+msgid "Select user"
+msgstr ""
+
+msgid "Session Limit"
+msgstr ""
+
+msgid "Session limit"
+msgstr ""
+
+msgid "Session recorded successfully."
+msgstr ""
+
+msgid "Settings updated successfully."
+msgstr ""
+
+msgid "Showing %1$s–%2$s of %3$s entries"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Success"
+msgstr ""
+
+msgid "Successful Logins"
+msgstr ""
+
+msgid "This message is shown on the login page when a user reaches their allowed session limit."
+msgstr ""
+
+msgid "Time"
+msgstr ""
+
+msgid "Toggle session limiting on or off globally."
+msgstr ""
+
+msgid "Total users added to the session limit list."
+msgstr ""
+
+msgid "Unable to generate CSV export."
+msgstr ""
+
+msgid "Use %d where you want the session limit number to appear."
+msgstr ""
+
+msgid "User"
+msgstr ""
+
+msgid "User Agent"
+msgstr ""
+
+msgid "User Details"
+msgstr ""
+
+msgid "User agent"
+msgstr ""
+
+msgid "Username"
+msgstr ""
+
+msgid "Users currently monitored by the limit system."
+msgstr ""
+
+msgid "Vegestic - Users Login Limit"
+msgstr ""
+
+msgid "Vegestic - Users Login Limit Data"
+msgstr ""
+
+msgid "View User Details"
+msgstr ""
+
+msgid "WordPress profile data"
+msgstr ""
+
+msgid "active"
+msgstr ""
+
+msgid "protected account(s)"
+msgstr ""
