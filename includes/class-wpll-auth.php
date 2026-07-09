@@ -77,6 +77,16 @@ class WPLL_Auth {
             return;
         }
 
+        if ( empty( $settings['users'] ) || ! isset( $settings['users'][ $user->ID ] ) ) {
+            return;
+        }
+
+        $user_config = $settings['users'][ $user->ID ];
+
+        if ( empty( $user_config['enabled'] ) ) {
+            return;
+        }
+
         $ip           = WPLL_Database::get_ip_address();
         $location     = WPLL_Database::resolve_location_for_ip( $ip );
         $user_agent   = isset( $_SERVER['HTTP_USER_AGENT'] )
