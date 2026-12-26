@@ -3,8 +3,8 @@
  * Plugin Name: Vegestic - Users Login Limit
  * Plugin URI: https://wordpress.org/plugins/vegestic-users-login-limit/
  * Description: Control concurrent login sessions per user. Set per-account session limits, monitor login history, track IP addresses and locations, and force-logout devices — all from your WordPress dashboard.
- * Version: 1.0.1
- * Author: Vegestic Solutions (Aqif Aziz)
+ * Version: 1.0.2
+ * Author: Vegestic Solutions
  * Author URI: https://profiles.wordpress.org/vegesticsolutions/
  * Text Domain: vegestic-users-login-limit
  * Domain Path: /languages
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
     exit;
 }
 
-define( 'WPLL_VERSION',    '1.0.1' );
+define( 'WPLL_VERSION',    '1.0.2' );
 define( 'WPLL_PLUGIN_FILE', __FILE__ );
 define( 'WPLL_PLUGIN_DIR',  plugin_dir_path( __FILE__ ) );
 define( 'WPLL_PLUGIN_URL',  plugin_dir_url( __FILE__ ) );

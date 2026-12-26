@@ -4,7 +4,7 @@ Tags: login, sessions, security, concurrent login, user management
 Requires at least: 5.8
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -77,6 +77,9 @@ Yes. Each user in the block list has their own configurable session limit. You c
 4. Login Message editor — customize the error shown to blocked users.
 
 == Changelog ==
+
+= 1.0.2 =
+* Update Completed 
 
 = 1.0.1 =
 * Security: Geo-location transients are now only created for valid, publicly routable IP addresses. Private, reserved, and localhost IP addresses are resolved as "Local Network" without writing a transient, preventing any transient-flooding vector via spoofed request headers.
